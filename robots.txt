@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://studyabroad.zedqhub.com/sitemap.xml
