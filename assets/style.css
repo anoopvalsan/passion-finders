@@ -73,3 +73,6 @@ address{font-style:normal;overflow-wrap:anywhere}
     @keyframes planning-card-in { from { opacity: .25; translate: 0 22px; } to { opacity: 1; translate: 0 0; } }
   }
 }
+
+h1, h2, h3, .hero, .page-hero { font-family: 'Open Sans', 'DM Sans', sans-serif; }
+.footer-top h3, .guide-list h2 { font-family: 'Open Sans', 'DM Sans', sans-serif; }
