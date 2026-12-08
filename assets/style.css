@@ -26,3 +26,8 @@ address{font-style:normal;overflow-wrap:anywhere}
 .nav nav a:is(:hover, :focus-visible, [aria-current]) { color: var(--paper); }
 .nav nav a:focus-visible::before { transform: translateY(0) rotate(0); }
 .ticker, .service-grid article > svg, .values article > svg { color: var(--paper); }
+
+.country-photo { margin: 0; }
+.country-photo img { height: clamp(260px, 36vw, 460px); border-radius: 12px; }
+.country-photo figcaption { margin-top: .5rem; color: var(--grey); font-size: .875rem; }
+.country-photo figcaption a { text-decoration: underline; }
