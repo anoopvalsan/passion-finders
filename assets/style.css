@@ -31,3 +31,45 @@ address{font-style:normal;overflow-wrap:anywhere}
 .country-photo img { height: clamp(260px, 36vw, 460px); border-radius: 12px; }
 .country-photo figcaption { margin-top: .5rem; color: var(--grey); font-size: .875rem; }
 .country-photo figcaption a { text-decoration: underline; }
+
+/* Keep the complete route visible while its white dashes move. */
+.flight-path path {
+  stroke: #fff;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-dasharray: 7 9;
+  stroke-dashoffset: 0;
+  vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0 0 2px #102f51) drop-shadow(0 1px 2px #102f51);
+  animation: flight-dashes 1s linear infinite;
+}
+@keyframes flight-dashes { to { stroke-dashoffset: -16; } }
+
+.planning-cards { gap: 20px; }
+.planning-cards > article {
+  padding: clamp(20px, 2.3vw, 32px);
+  background: #fff;
+  border: 1px solid #d8e4e7;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px #102f5112;
+  transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+.planning-cards > article > svg { transition: transform .28s ease; }
+@media (hover: hover) {
+  .planning-cards > article:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px #102f5224;
+    border-color: #159bd7;
+  }
+  .planning-cards > article:hover > svg { transform: translateY(-3px) rotate(-6deg); }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .planning-cards > article {
+      animation: planning-card-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 85%;
+    }
+    @keyframes planning-card-in { from { opacity: .25; translate: 0 22px; } to { opacity: 1; translate: 0 0; } }
+  }
+}
