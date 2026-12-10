@@ -76,3 +76,8 @@ address{font-style:normal;overflow-wrap:anywhere}
 
 h1, h2, h3, .hero, .page-hero { font-family: 'Open Sans', 'DM Sans', sans-serif; }
 .footer-top h3, .guide-list h2 { font-family: 'Open Sans', 'DM Sans', sans-serif; }
+
+.enquiry-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.form-panel .enquiry-actions .button { margin-top: 0; }
+.enquiry-actions .enquiry-download { background: #fff; color: var(--ink); }
+.enquiry-actions .enquiry-download:hover { background: var(--pale); }

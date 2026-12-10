@@ -19,5 +19,5 @@ Cloudflare DNS: add a DNS-only CNAME named `studyabroad` pointing to `anoopvalsa
 
 Sticky navigation with capsule hover animation, responsive mobile menu, six destination pages and search, study planning brief generator and downloads, prepared WhatsApp enquiries, student guides, FAQ and privacy page. Reduced motion preference respected. No backend or enquiry database.
 
-Contact: aebeeacademy2016@gmail.com / +91 88912 74642.
+Contact: passionfinders79@gmail.com / +91 88912 74642.
 Photography: Unsplash (loaded remotely). Fonts: Google Fonts (DM Sans and Manrope). Icons: custom inline SVG.
