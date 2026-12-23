@@ -11,7 +11,7 @@ Open http://localhost:4173.
 ## Publishing
 
 In repository Settings → Pages choose Deploy from a branch, `main`, `/ (root)`.
-Custom domain: `studyabroad.zedqhub.com` (also declared in CNAME).
+Custom domain: `www.passionfinders.in` (also declared in CNAME).
 
 Cloudflare DNS: add a DNS-only CNAME named `studyabroad` pointing to `anoopvalsan.github.io`. Once GitHub verifies DNS and provisions a certificate, enable Enforce HTTPS in Pages.
 
